@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-menu">
+        <h1>PONG</h1>
+        <button id="one-player">1 Jugador</button>
+        <button id="two-players">2 Jugadores</button>
+    </div>
+    <div id="difficulty-menu" style="display: none;">
+        <h2>Elige la dificultad</h2>
+        <button id="easy">Fácil</button>
+        <button id="normal">Normal</button>
+        <button id="hard">Difícil</button>
+        <br>
+        <button id="back-to-main">Volver</button>
+    </div>
+    <div id="game-container" style="display: none; align-items: center;">
+        <div id="p1-controls" class="controls-guide"></div>
+        <canvas id="pongCanvas"></canvas>
+        <div id="p2-controls" class="controls-guide"></div>
+    </div>
+    <div id="in-game-ui" style="display: none;">
+        <button id="back-to-menu-ingame">Menú Principal</button>
+    </div>
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
